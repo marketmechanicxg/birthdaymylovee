@@ -526,8 +526,8 @@ function initGallery() {
     {
       img:     './assets/images/img1.jpeg',
       num:     '01',
-      title:   'Effortlessly Beautiful',
-      quote:   '"Even the simplest moment turns perfect with you in it."',
+      title:   'Effortlessly Shine',
+      quote:   '"Your smile is my favorite destination, no matter how many miles are between us"',
       fallback:'linear-gradient(135deg,#030810 0%,#0a1f3d 40%,#0d3060 70%,#1a5f8a 100%)',
       icon:    '❄️',
       iconBg1: 'rgba(79,195,247,0.2)',
